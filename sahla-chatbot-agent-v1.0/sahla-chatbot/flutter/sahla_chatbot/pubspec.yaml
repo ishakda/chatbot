@@ -1,0 +1,19 @@
+name: sahla_chatbot
+description: Open-source AI chatbot module for the Sahla marketplace app (Flutter + Supabase).
+version: 1.0.0
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  supabase_flutter: ^2.5.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
